@@ -43,7 +43,8 @@ animal-explorer/
 │   ├── retrieve.py                # semantic search + top-k experiment
 │   ├── agent.py                   # LangGraph StateGraph, nodes, routing, compile, diagram export
 │   ├── main.py                    # entry point: run the agent on an image
-│   └── evaluate_agent.py          # end-to-end evaluation on test images
+│   ├── evaluate_agent.py          # end-to-end evaluation on test images
+│   └── app.py                     # bonus: Gradio web interface
 ├── knowledge_base/
 │   └── animal_explorer_knowledge_base.jsonl
 ├── data/                          # split indices (generated, kept for reproducibility)
@@ -97,6 +98,7 @@ All commands are run from the `animal-explorer/` folder.
 | 4-5. Agent + diagram | `python src/main.py --export-graph` | `results/langgraph_workflow.png/.mmd` |
 | 4. Run agent on an image | `python src/main.py --image path/to/image.jpg` | report printed and saved to `results/sample_reports/` |
 | 8. End-to-end evaluation | `python src/evaluate_agent.py` | `results/agent_evaluation/`, `results/sample_reports/` |
+| Bonus: web UI | `python src/app.py` | Gradio app at http://127.0.0.1:7860 |
 
 Useful options:
 
@@ -108,6 +110,10 @@ python src/main.py --test-index 12413 --tag success      # a test-set image by d
 python src/main.py --random-test 5                       # 5 random test images (seed 42)
 python src/main.py --test-index 4051 --confidence-threshold 0.7 --evidence-threshold 0.45 --top-k 6
 ```
+
+### Gradio interface (bonus)
+
+`python src/app.py` opens a browser UI. Upload an image (or pick a test-set example) and press **Analyze**. The same compiled LangGraph agent runs and the page shows the top-3 predictions, the executed workflow path, warnings, and the full report. Sliders for the confidence threshold, evidence threshold and top-k let you trigger the uncertain and missing-evidence paths live. The models are loaded once at startup, so each analysis takes a fraction of a second. Runs are traced to LangSmith with the tag `gradio`.
 
 On Windows, DataLoader workers can fail with `WinError 1455` (paging file too small). The scripts therefore default to `--num-workers 0`.
 

@@ -31,3 +31,6 @@ langsmith
 
 # Ortam degiskenleri (.env)
 python-dotenv
+
+# Bonus: web arayuzu
+gradio

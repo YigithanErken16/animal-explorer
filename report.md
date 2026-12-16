@@ -144,6 +144,10 @@ Each report contains:
 
 Because the text is taken verbatim from retrieved passages, the report cannot introduce unsupported claims. Seven reports covering different situations are in `results/sample_reports/`, and all 37 evaluation reports are in `results/agent_evaluation/reports/`.
 
+## 5.4 Bonus: Gradio interface
+
+`src/app.py` wraps the same compiled graph in a Gradio web interface. The user uploads an image or picks a test-set example. The page shows the top-3 predictions, the executed workflow path, the warnings and the full report. Sliders for the confidence threshold, evidence threshold and top-k make it possible to trigger the uncertain and missing-evidence paths interactively. The models are loaded once at startup, so the per-image latency matches the batch evaluation.
+
 # 6. LangSmith tracing and debugging
 
 Tracing is enabled through environment variables loaded from `.env` (`LANGSMITH_TRACING`, `LANGSMITH_API_KEY`, `LANGSMITH_PROJECT`). The key is never in the source code. Every run gets a descriptive name (`animal_explorer:<image>`), tags (e.g. `success`, `uncertain`, `eval`) and its thresholds as metadata. Five traces are provided in `results/langsmith_traces/`:
