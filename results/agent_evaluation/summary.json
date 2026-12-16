@@ -1,0 +1,32 @@
+{
+  "n_runs": 37,
+  "n_random": 30,
+  "classes_covered_random": 10,
+  "classification_accuracy_random": 0.9,
+  "classification_accuracy_random_plus_hard": 0.7714,
+  "retrieval_relevance_true_label_random": 0.9,
+  "retrieval_relevance_true_label_all": 0.7714,
+  "report_completeness_random": 1.0,
+  "transitions_correct": "37/37",
+  "low_conf_flagged_among_wrong": "4/8",
+  "low_conf_flagged_among_correct": "0/27",
+  "evidence_tests": [
+    {
+      "run": "evidence_test_12804_Elephant_ev0.68",
+      "evidence_threshold": 0.68,
+      "retrieval_attempts": 2,
+      "evidence_status": "sufficient",
+      "n_relevant_docs": 3
+    },
+    {
+      "run": "evidence_test_12804_Elephant_ev0.8",
+      "evidence_threshold": 0.8,
+      "retrieval_attempts": 2,
+      "evidence_status": "insufficient",
+      "n_relevant_docs": 0
+    }
+  ],
+  "time_first_run_s": 3.87,
+  "time_mean_s_excl_first": 0.032,
+  "time_median_s_excl_first": 0.03
+}

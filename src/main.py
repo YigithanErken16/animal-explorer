@@ -17,6 +17,7 @@ Ciktilar:
 import argparse
 import json
 import random
+from functools import lru_cache
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -32,15 +33,21 @@ REPORTS_DIR = RESULTS_DIR / "sample_reports"
 TEST_IMAGES_DIR = RESULTS_DIR / "test_images"
 
 
-def save_test_image(index: int) -> Path:
-    """Test kumesindeki bir goruntuyu diske kaydeder (ajan dosya yolu ile calisir)."""
+@lru_cache(maxsize=1)
+def _dataset_and_split():
+    """Veri setini ve split bilgisini bir kez yukler (coklu goruntude tekrar yuklenmez)."""
     from datasets import load_dataset
 
     from data import load_split
     split = load_split()
-    if index not in set(split["test"]):
+    return load_dataset(split["dataset"], split="train"), split, frozenset(split["test"])
+
+
+def save_test_image(index: int) -> Path:
+    """Test kumesindeki bir goruntuyu diske kaydeder (ajan dosya yolu ile calisir)."""
+    ds, split, test_set = _dataset_and_split()
+    if index not in test_set:
         raise ValueError(f"{index} test kumesinde degil. Sadece test indeksleri kullanilmali.")
-    ds = load_dataset(split["dataset"], split="train")
     item = ds[index]
     label = split["class_names"][item[split["label_column"]]]
     TEST_IMAGES_DIR.mkdir(parents=True, exist_ok=True)
@@ -55,7 +62,8 @@ def run_one(app, image_path: Path, args, tag=None):
     state = run_agent(app, image_path, args.confidence_threshold, args.evidence_threshold,
                       args.top_k, run_name=f"animal_explorer:{image_path.stem}", tags=tags)
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
-    stem = image_path.stem
+    # Etiket varsa dosya adina eklenir: ayni goruntunun farkli calismalari birbirinin uzerine yazmaz
+    stem = f"{image_path.stem}_{tag}" if tag else image_path.stem
     (REPORTS_DIR / f"{stem}_report.md").write_text(state["report"], encoding="utf-8")
     keep = ["image_path", "predicted_class", "confidence", "top_predictions", "prediction_status",
             "retrieval_attempts", "retrieval_mode", "retrieval_queries", "evidence_status",

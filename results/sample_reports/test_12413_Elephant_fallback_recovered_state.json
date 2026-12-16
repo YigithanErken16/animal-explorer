@@ -1,0 +1,109 @@
+{
+  "image_path": "C:\\Users\\yigit\\OneDrive\\Masaüstü\\MMAI Odev\\animal-explorer\\results\\test_images\\test_12413_Elephant.png",
+  "predicted_class": "Elephant",
+  "confidence": 0.9999,
+  "top_predictions": [
+    [
+      "Elephant",
+      0.9999
+    ],
+    [
+      "Dog",
+      0.0001
+    ],
+    [
+      "Squirrel",
+      0.0
+    ]
+  ],
+  "prediction_status": "confident",
+  "retrieval_attempts": 2,
+  "retrieval_mode": "topic_fallback",
+  "retrieval_queries": [
+    "Elephant physical identification and appearance",
+    "Elephant habitat and distribution",
+    "Elephant diet and feeding",
+    "Elephant behavior",
+    "Elephant life cycle and reproduction",
+    "Elephant ecological role and interesting facts"
+  ],
+  "evidence_status": "sufficient",
+  "relevant_docs": [
+    {
+      "record_id": "KB-06-02",
+      "animal_label": "Elephant",
+      "topic": "Habitat and distribution",
+      "text": "Elephant. Elephants occur in parts of Africa and Asia, depending on species. Different populations live in savannas, forests, grasslands, and mixed habitats. They require access to large quantities of plant food and water and often move over wide areas. Habitat fragmentation and conflict with people can restrict movement and threaten populations.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.2508,
+      "similarity": 0.7492,
+      "query": "Elephant habitat and distribution"
+    },
+    {
+      "record_id": "KB-06-06",
+      "animal_label": "Elephant",
+      "topic": "Ecological role and interesting facts",
+      "text": "Elephant. Elephants influence ecosystems by dispersing seeds, moving through vegetation, digging for water, and opening pathways. They are sometimes called ecosystem engineers. Important threats include habitat loss, human-elephant conflict, and poaching. Not all elephants have large visible tusks, and conservation status differs among elephant species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.2605,
+      "similarity": 0.7395,
+      "query": "Elephant ecological role and interesting facts"
+    },
+    {
+      "record_id": "KB-06-01",
+      "animal_label": "Elephant",
+      "topic": "Identification",
+      "text": "Elephant. Elephants are very large terrestrial mammals with a muscular trunk, thick skin, column-like legs, and broad ears. The trunk is an extended nose and upper lip used to smell, touch, drink, and manipulate objects. African and Asian elephants differ in ear shape, body proportions, and other features. Tusks are elongated upper incisors and are not present in every individual.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3007,
+      "similarity": 0.6993,
+      "query": "Elephant physical identification and appearance"
+    }
+  ],
+  "warnings": [
+    "Insufficient evidence after attempt 1 (filtered_general): 1 relevant passage(s) with similarity >= 0.68, at least 3 required."
+  ],
+  "errors": [],
+  "node_history": [
+    "classify_image",
+    "check_prediction",
+    "retrieve_information",
+    "check_evidence",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.4063
+    },
+    {
+      "node": "check_prediction",
+      "seconds": 0.0
+    },
+    {
+      "node": "retrieve_information#1",
+      "seconds": 3.4377
+    },
+    {
+      "node": "check_evidence",
+      "seconds": 0.0
+    },
+    {
+      "node": "retrieve_information#2",
+      "seconds": 0.0396
+    },
+    {
+      "node": "check_evidence",
+      "seconds": 0.0
+    },
+    {
+      "node": "generate_report",
+      "seconds": 0.0
+    }
+  ],
+  "status": "completed_with_warnings",
+  "total_time_s": 3.944
+}

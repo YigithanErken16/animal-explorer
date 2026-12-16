@@ -158,12 +158,13 @@ def retrieve_information(state: AgentState) -> dict:
             # Yedek: her rapor konusu icin ayri, daha dar sorgu (filtresiz, sonra hayvana gore ayiklanir)
             mode = "topic_fallback"
             queries = [f"{animal} {t}" for t in FALLBACK_TOPIC_QUERIES]
-            seen, docs = set(), []
+            # Ayni pasaj birden fazla sorguda gelebilir: en yuksek benzerligi olan tutulur
+            best = {}
             for q in queries:
                 for d in retrieve(animal, k=2, filter_by_animal=False, query=q):
-                    if d["record_id"] not in seen:
-                        seen.add(d["record_id"])
-                        docs.append(d)
+                    if d["record_id"] not in best or d["similarity"] > best[d["record_id"]]["similarity"]:
+                        best[d["record_id"]] = {**d, "query": q}
+            docs = sorted(best.values(), key=lambda d: d["similarity"], reverse=True)
         update = {"retrieved_docs": docs}
         errors = []
     except Exception as e:
