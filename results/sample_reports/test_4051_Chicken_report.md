@@ -4,40 +4,40 @@
 
 ## Animal Identification
 
-- **Predicted animal:** Chicken
-- **Classification confidence:** 25.0%
-- **Top predictions:** Chicken (25.0%), Horse (24.9%), Dog (20.1%)
+- **Predicted animal:** Horse
+- **Classification confidence:** 25.5%
+- **Top predictions:** Horse (25.5%), Chicken (21.3%), Dog (20.0%)
 
 ## Retrieved Animal Information
 
 ### General description
-The chicken is a domesticated bird descended primarily from red junglefowl. It has feathers, a beak, two legs, and wings. Many chickens have a comb on the head and wattles below the beak, though size and shape vary. Adult males are commonly called roosters and adult females hens; young chickens are chicks. [KB-03-01]
+The horse is a large hoofed mammal in the family Equidae. It has a long neck, a mane, strong legs, and one main weight-bearing hoof on each foot. Horses are adapted for running and have large eyes positioned toward the sides of the head. Body size, coat pattern, and conformation vary among breeds. [KB-07-01]
 
 ### Habitat
-Chickens are kept on farms, in backyards, and in other human-managed environments worldwide. They need suitable shelter, water, feeding space, and protection from predators and extreme weather. Some chickens range outdoors to forage; others live in enclosed production systems. Domestic chickens are not confined to a single natural habitat. [KB-03-02]
+Domestic horses are kept on farms, ranches, pastures, and stables around the world. Feral horse populations also live in some grasslands and dry landscapes. Horses need appropriate forage, water, movement, and protection from hazardous weather. Pasture and stable management affect health, hoof condition, and well-being. [KB-07-02]
 
 ### Diet
-Chickens are omnivores. They eat seeds, grains, green plant material, and small invertebrates such as insects and worms when available. Their beaks peck at food, and the muscular gizzard helps grind food after swallowing. A balanced managed diet supports growth, health, and egg production. [KB-03-03]
+Horses are herbivores that primarily eat grasses, hay, and other fibrous plant materials. Unlike cattle, they are hindgut fermenters: microbes in the cecum and colon help process plant fiber. Horses typically feed for many hours across the day. Diet changes must be managed carefully because their digestive systems are sensitive to abrupt changes. [KB-07-03]
 
 ### Behavior
-Chickens are social birds that may form dominance relationships commonly called a pecking order. They scratch the ground while foraging, dust-bathe to help maintain feathers, and roost when resting. Roosters may crow, and hens use a variety of calls. Domestic chickens can fly short distances, but most are not strong sustained fliers. [KB-03-04]
+Horses are social animals that often form stable relationships in groups. As prey animals, they are attentive to sights and sounds and may flee perceived danger. They communicate through ear position, tail movement, posture, and vocalizations. Training uses learning and repetition, and handling should account for their size and flight responses. [KB-07-04]
 
 ### Life cycle
-A hen can lay eggs, and fertilized eggs may develop into chicks when incubated under appropriate conditions. Chicken embryos typically develop for about 21 days before hatching. Chicks grow feathers and mature over time. Hens can lay unfertilized eggs, so not every egg contains a developing chick. [KB-03-05]
+A female horse is a mare, an adult male is a stallion, and a young horse is a foal. Gestation lasts roughly 11 months, commonly producing a single foal. Healthy foals can stand and begin walking shortly after birth. Horses continue developing after early growth, and maturation timing depends on breed and individual factors. [KB-07-05]
 
 ### Interesting facts
-Chickens are an important source of eggs and meat in many food systems. In small-scale settings they may consume insects and contribute manure that can be composted appropriately. Different breeds have been selected for egg production, meat production, appearance, or dual-purpose use. Chicken care requires attention to welfare and hygiene. [KB-03-06]
+Horses have been important in transportation, agriculture, sport, and companionship. Their leg anatomy and hooves support efficient movement over open terrain. Horses have a broad field of vision because their eyes are on the sides of the head. Regular hoof care and suitable exercise are essential for domestic horse welfare. [KB-07-06]
 
 ## Evidence
 
 | Record ID | Topic | Similarity | Sources |
 |---|---|---|---|
-| KB-03-01 | Identification | 0.679 | Encyclopaedia Britannica - Chicken; Smithsonian National Zoo - Domestic Chicken |
-| KB-03-06 | Ecological role and interesting facts | 0.610 | Encyclopaedia Britannica - Chicken; Smithsonian National Zoo - Domestic Chicken |
-| KB-03-03 | Diet and feeding | 0.600 | Encyclopaedia Britannica - Chicken; Smithsonian National Zoo - Domestic Chicken |
-| KB-03-02 | Habitat and distribution | 0.592 | Encyclopaedia Britannica - Chicken; Smithsonian National Zoo - Domestic Chicken |
-| KB-03-04 | Behavior and adaptations | 0.529 | Encyclopaedia Britannica - Chicken; Smithsonian National Zoo - Domestic Chicken |
-| KB-03-05 | Life cycle and reproduction | 0.463 | Encyclopaedia Britannica - Chicken; Smithsonian National Zoo - Domestic Chicken |
+| KB-07-01 | Identification | 0.692 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |
+| KB-07-06 | Ecological role and interesting facts | 0.633 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |
+| KB-07-03 | Diet and feeding | 0.613 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |
+| KB-07-04 | Behavior and communication | 0.600 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |
+| KB-07-05 | Life cycle and reproduction | 0.582 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |
+| KB-07-02 | Habitat and distribution | 0.569 | Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care |
 
 Knowledge base: Animal Explorer Knowledge Base v1.0 (provided with the assignment).
 
@@ -47,4 +47,4 @@ Knowledge base: Animal Explorer Knowledge Base v1.0 (provided with the assignmen
 - **Retrieval status:** sufficient (attempts: 1, last mode: filtered_general)
 - **Workflow path:** classify_image -> check_prediction -> handle_uncertain -> retrieve_information -> check_evidence -> generate_report -> finish
 - **Warnings:** 
-  - Low classification confidence: 25.0% is below the 70% threshold. The identification may be wrong. Top candidates: Chicken (25.0%), Horse (24.9%), Dog (20.1%).
+  - Low classification confidence: 25.5% is below the 70% threshold. The identification may be wrong. Top candidates: Horse (25.5%), Chicken (21.3%), Dog (20.0%).

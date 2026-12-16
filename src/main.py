@@ -44,9 +44,9 @@ def save_test_image(index: int) -> Path:
     item = ds[index]
     label = split["class_names"][item[split["label_column"]]]
     TEST_IMAGES_DIR.mkdir(parents=True, exist_ok=True)
-    path = TEST_IMAGES_DIR / f"test_{index}_{label}.jpg"
+    path = TEST_IMAGES_DIR / f"test_{index}_{label}.png"
     if not path.exists():
-        item[split["image_column"]].convert("RGB").save(path, quality=95)
+        item[split["image_column"]].convert("RGB").save(path)  # PNG: kayipsiz, pikseller degismez
     return path
 
 
