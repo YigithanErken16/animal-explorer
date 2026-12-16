@@ -1,0 +1,79 @@
+{
+  "image_path": "C:\\Users\\yigit\\OneDrive\\Masaüstü\\MMAI Odev\\animal-explorer\\results\\test_images\\test_12413_Elephant.png",
+  "predicted_class": "Elephant",
+  "confidence": 0.9999,
+  "top_predictions": [
+    [
+      "Elephant",
+      0.9999
+    ],
+    [
+      "Dog",
+      0.0001
+    ],
+    [
+      "Squirrel",
+      0.0
+    ]
+  ],
+  "prediction_status": "confident",
+  "retrieval_attempts": 2,
+  "retrieval_mode": "topic_fallback",
+  "retrieval_queries": [
+    "Elephant physical identification and appearance",
+    "Elephant habitat and distribution",
+    "Elephant diet and feeding",
+    "Elephant behavior",
+    "Elephant life cycle and reproduction",
+    "Elephant ecological role and interesting facts"
+  ],
+  "evidence_status": "insufficient",
+  "relevant_docs": [],
+  "warnings": [
+    "Insufficient evidence after attempt 1 (filtered_general): 0 relevant passage(s) with similarity >= 0.80, at least 3 required.",
+    "Insufficient evidence after attempt 2 (topic_fallback): 0 relevant passage(s) with similarity >= 0.80, at least 3 required."
+  ],
+  "errors": [],
+  "node_history": [
+    "classify_image",
+    "check_prediction",
+    "retrieve_information",
+    "check_evidence",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.3845
+    },
+    {
+      "node": "check_prediction",
+      "seconds": 0.0
+    },
+    {
+      "node": "retrieve_information#1",
+      "seconds": 3.5811
+    },
+    {
+      "node": "check_evidence",
+      "seconds": 0.0
+    },
+    {
+      "node": "retrieve_information#2",
+      "seconds": 0.042
+    },
+    {
+      "node": "check_evidence",
+      "seconds": 0.0
+    },
+    {
+      "node": "generate_report",
+      "seconds": 0.0
+    }
+  ],
+  "status": "completed_with_warnings",
+  "total_time_s": 4.079
+}
