@@ -1,0 +1,123 @@
+{
+  "image_path": "C:\\Users\\yigit\\OneDrive\\Masaüstü\\MMAI Odev\\animal-explorer\\results\\test_images\\test_2722_Cat.jpg",
+  "predicted_class": "Cat",
+  "confidence": 0.3289,
+  "top_predictions": [
+    [
+      "Cat",
+      0.3289
+    ],
+    [
+      "Cow",
+      0.2603
+    ],
+    [
+      "Squirrel",
+      0.165
+    ]
+  ],
+  "prediction_status": "uncertain",
+  "retrieval_attempts": 1,
+  "retrieval_mode": "filtered_general",
+  "retrieval_queries": [
+    "Cat: general description and physical characteristics, habitat, diet, behavior, life cycle, and interesting facts"
+  ],
+  "evidence_status": "sufficient",
+  "relevant_docs": [
+    {
+      "record_id": "KB-02-01",
+      "animal_label": "Cat",
+      "topic": "Identification",
+      "text": "Cat. The domestic cat (Felis catus) is a small carnivorous mammal in the family Felidae. Cats have flexible bodies, whiskers, retractable claws on most toes, and forward-facing eyes. They have excellent balance and agile movements. Domestic cats vary greatly in fur color, pattern, hair length, and body size.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus",
+      "distance": 0.3481,
+      "similarity": 0.6519
+    },
+    {
+      "record_id": "KB-02-02",
+      "animal_label": "Cat",
+      "topic": "Habitat and distribution",
+      "text": "Cat. Domestic cats live with people in homes, farms, villages, and cities across much of the world. Free-ranging and feral cats may also live in rural areas and other landscapes. Their widespread distribution results from long-term association with humans rather than a single natural wild habitat. Cats require access to food, water, shelter, and safe resting places.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus",
+      "distance": 0.3938,
+      "similarity": 0.6062
+    },
+    {
+      "record_id": "KB-02-04",
+      "animal_label": "Cat",
+      "topic": "Behavior and communication",
+      "text": "Cat. Cats communicate using body posture, tail position, vocalizations, scent marking, and facial expressions. They often groom their coats and spend substantial time resting. Many cats are active around dawn and dusk, though household routines influence activity. Scratching can help maintain claws and communicate through visual and scent marks.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus",
+      "distance": 0.4361,
+      "similarity": 0.5639
+    },
+    {
+      "record_id": "KB-02-03",
+      "animal_label": "Cat",
+      "topic": "Diet and feeding",
+      "text": "Cat. Cats are obligate carnivores, meaning their nutritional needs depend on nutrients normally supplied by animal-based food. Their natural hunting behavior targets small mammals, birds, and other small animals. Pet cats are typically fed formulated diets intended to provide necessary nutrients. The fact that cats sometimes chew plants does not make them herbivores.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus",
+      "distance": 0.442,
+      "similarity": 0.558
+    },
+    {
+      "record_id": "KB-02-06",
+      "animal_label": "Cat",
+      "topic": "Ecological role and interesting facts",
+      "text": "Cat. Cats have lived alongside people for thousands of years and historically helped control rodents. Their whiskers provide sensory information near the face, and their hearing can detect high-frequency sounds. Outdoors, predation by free-ranging cats can affect wildlife, especially small birds and mammals. Responsible pet care includes appropriate nutrition and veterinary care.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus",
+      "distance": 0.4488,
+      "similarity": 0.5512
+    },
+    {
+      "record_id": "KB-02-05",
+      "animal_label": "Cat",
+      "topic": "Life cycle and reproduction",
+      "text": "Cat. Cats give birth to live young called kittens. Newborn kittens are dependent on their mother for warmth, milk, and care. Kittens gradually develop coordination, vision, social behavior, and hunting skills. Adult cats can reproduce more than once in a year under favorable conditions. Lifespan depends on health care, environment, and whether a cat lives indoors or outdoors.",
+      "sources": "BBC Earth - Cat facts; NCBI Taxonomy - Felis catus",
+      "distance": 0.4728,
+      "similarity": 0.5272
+    }
+  ],
+  "warnings": [
+    "Low classification confidence: 32.9% is below the 70% threshold. The identification may be wrong. Top candidates: Cat (32.9%), Cow (26.0%), Squirrel (16.5%)."
+  ],
+  "errors": [],
+  "node_history": [
+    "classify_image",
+    "check_prediction",
+    "handle_uncertain",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.0121
+    },
+    {
+      "node": "check_prediction",
+      "seconds": 0.0
+    },
+    {
+      "node": "handle_uncertain",
+      "seconds": 0.0
+    },
+    {
+      "node": "retrieve_information#1",
+      "seconds": 0.011
+    },
+    {
+      "node": "check_evidence",
+      "seconds": 0.0
+    },
+    {
+      "node": "generate_report",
+      "seconds": 0.0
+    }
+  ],
+  "status": "completed_with_warnings",
+  "total_time_s": 0.025
+}

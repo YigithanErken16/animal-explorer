@@ -1,0 +1,123 @@
+{
+  "image_path": "C:\\Users\\yigit\\OneDrive\\Masaüstü\\MMAI Odev\\animal-explorer\\results\\test_images\\test_2795_Cat.jpg",
+  "predicted_class": "Dog",
+  "confidence": 0.322,
+  "top_predictions": [
+    [
+      "Dog",
+      0.322
+    ],
+    [
+      "Cat",
+      0.2347
+    ],
+    [
+      "Chicken",
+      0.1922
+    ]
+  ],
+  "prediction_status": "uncertain",
+  "retrieval_attempts": 1,
+  "retrieval_mode": "filtered_general",
+  "retrieval_queries": [
+    "Dog: general description and physical characteristics, habitat, diet, behavior, life cycle, and interesting facts"
+  ],
+  "evidence_status": "sufficient",
+  "relevant_docs": [
+    {
+      "record_id": "KB-05-01",
+      "animal_label": "Dog",
+      "topic": "Identification",
+      "text": "Dog. The domestic dog is a mammal in the family Canidae and is closely related to wolves. Dogs have four legs, fur or hair, a keen sense of smell, and teeth adapted for a varied animal-based diet. Breeds differ markedly in height, body build, ear shape, muzzle length, and coat. A single visual category called dog can therefore contain large variation.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds",
+      "distance": 0.3583,
+      "similarity": 0.6417
+    },
+    {
+      "record_id": "KB-05-02",
+      "animal_label": "Dog",
+      "topic": "Habitat and distribution",
+      "text": "Dog. Dogs live alongside humans around the world in cities, villages, farms, and rural settlements. Working dogs may be found in fields, mountainous terrain, or specialized service settings. Their needs include shelter, food, clean water, movement, and social interaction. Feral and free-ranging dogs exist in some regions, but most domestic dogs are directly or indirectly associated with people.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds",
+      "distance": 0.4304,
+      "similarity": 0.5696
+    },
+    {
+      "record_id": "KB-05-04",
+      "animal_label": "Dog",
+      "topic": "Behavior and communication",
+      "text": "Dog. Dogs use barking, whining, posture, facial expressions, tail movement, scent, and body orientation to communicate. They can learn associations between cues and rewards, enabling training for companionship and work. Some breeds have strong herding, retrieving, guarding, or tracking tendencies, but individual temperament also depends on experience and environment.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds",
+      "distance": 0.4335,
+      "similarity": 0.5665
+    },
+    {
+      "record_id": "KB-05-06",
+      "animal_label": "Dog",
+      "topic": "Ecological role and interesting facts",
+      "text": "Dog. Dogs assist people in companionship, search-and-rescue, guiding, detection, herding, and many other tasks. Their sense of smell is especially developed, which supports scent-based work. Dogs are highly diverse because of selective breeding. Responsible ownership includes training, veterinary care, exercise, and prevention of unwanted impacts on wildlife.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds",
+      "distance": 0.4626,
+      "similarity": 0.5374
+    },
+    {
+      "record_id": "KB-05-03",
+      "animal_label": "Dog",
+      "topic": "Diet and feeding",
+      "text": "Dog. Domestic dogs are generally flexible eaters and can digest a mix of animal and plant-derived ingredients when their diets are nutritionally complete. Their nutritional needs differ from those of obligate carnivores such as cats. Dogs should receive balanced food suitable for their age and health. Some human foods and substances are unsafe for dogs.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds",
+      "distance": 0.4977,
+      "similarity": 0.5023
+    },
+    {
+      "record_id": "KB-05-05",
+      "animal_label": "Dog",
+      "topic": "Life cycle and reproduction",
+      "text": "Dog. Dogs give birth to live young called puppies. Puppies initially depend on milk and care, then gradually develop mobility and social skills. Early social experiences affect behavior. Many dogs reach physical maturity within roughly one to two years, with timing varying by breed size. Lifespan depends on breed, genetics, health, and care.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds",
+      "distance": 0.5008,
+      "similarity": 0.4992
+    }
+  ],
+  "warnings": [
+    "Low classification confidence: 32.2% is below the 70% threshold. The identification may be wrong. Top candidates: Dog (32.2%), Cat (23.5%), Chicken (19.2%)."
+  ],
+  "errors": [],
+  "node_history": [
+    "classify_image",
+    "check_prediction",
+    "handle_uncertain",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.0131
+    },
+    {
+      "node": "check_prediction",
+      "seconds": 0.0
+    },
+    {
+      "node": "handle_uncertain",
+      "seconds": 0.0
+    },
+    {
+      "node": "retrieve_information#1",
+      "seconds": 0.0109
+    },
+    {
+      "node": "check_evidence",
+      "seconds": 0.0
+    },
+    {
+      "node": "generate_report",
+      "seconds": 0.0
+    }
+  ],
+  "status": "completed_with_warnings",
+  "total_time_s": 0.025
+}

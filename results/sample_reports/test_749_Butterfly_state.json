@@ -1,0 +1,116 @@
+{
+  "image_path": "C:\\Users\\yigit\\OneDrive\\Masaüstü\\MMAI Odev\\animal-explorer\\results\\test_images\\test_749_Butterfly.jpg",
+  "predicted_class": "Butterfly",
+  "confidence": 1.0,
+  "top_predictions": [
+    [
+      "Butterfly",
+      1.0
+    ],
+    [
+      "Dog",
+      0.0
+    ],
+    [
+      "Horse",
+      0.0
+    ]
+  ],
+  "prediction_status": "confident",
+  "retrieval_attempts": 1,
+  "retrieval_mode": "filtered_general",
+  "retrieval_queries": [
+    "Butterfly: general description and physical characteristics, habitat, diet, behavior, life cycle, and interesting facts"
+  ],
+  "evidence_status": "sufficient",
+  "relevant_docs": [
+    {
+      "record_id": "KB-01-02",
+      "animal_label": "Butterfly",
+      "topic": "Habitat and distribution",
+      "text": "Butterfly. Butterflies occur in a wide range of terrestrial habitats, including gardens, meadows, grasslands, woodland edges, mountains, and tropical forests. A habitat must support both adults and caterpillars. Adults often need nectar-producing flowers, while the larvae depend on specific host plants. Butterfly diversity differs greatly across regions and climates.",
+      "sources": "Australian Museum - Lepidoptera; BBC Earth - Butterfly facts",
+      "distance": 0.2575,
+      "similarity": 0.7425
+    },
+    {
+      "record_id": "KB-01-06",
+      "animal_label": "Butterfly",
+      "topic": "Ecological role and interesting facts",
+      "text": "Butterfly. Many butterflies visit flowers and may contribute to pollination. Their caterpillars provide food for birds and other animals, while adults are prey for many predators. Changes in butterfly populations can help researchers notice changes in local environments. The diversity of wing patterns reflects different evolutionary adaptations.",
+      "sources": "Australian Museum - Lepidoptera; BBC Earth - Butterfly facts",
+      "distance": 0.2898,
+      "similarity": 0.7102
+    },
+    {
+      "record_id": "KB-01-01",
+      "animal_label": "Butterfly",
+      "topic": "Identification",
+      "text": "Butterfly. A butterfly is a winged insect related to moths. Adult butterflies typically have two pairs of wings, six legs, a three-part body, and antennae with enlarged tips. Their wings are covered in tiny scales that create colors and patterns. Different species can look very different in size, wing shape, and coloration.",
+      "sources": "Australian Museum - Lepidoptera; BBC Earth - Butterfly facts",
+      "distance": 0.3048,
+      "similarity": 0.6952
+    },
+    {
+      "record_id": "KB-01-04",
+      "animal_label": "Butterfly",
+      "topic": "Behavior and adaptations",
+      "text": "Butterfly. Butterflies frequently bask in sunlight to warm their bodies before flight. Wing colors can aid camouflage, warning, or mate recognition. Some species migrate long distances; others remain within small areas. Butterflies detect environmental cues through their eyes and antennae. Not every butterfly migrates or has bright wings.",
+      "sources": "Australian Museum - Lepidoptera; BBC Earth - Butterfly facts",
+      "distance": 0.3238,
+      "similarity": 0.6762
+    },
+    {
+      "record_id": "KB-01-05",
+      "animal_label": "Butterfly",
+      "topic": "Life cycle and reproduction",
+      "text": "Butterfly. Butterflies undergo complete metamorphosis with four stages: egg, larva (caterpillar), pupa (chrysalis), and adult. Females generally lay eggs on or near suitable host plants. Caterpillars grow by feeding and molting; the pupa undergoes major body reorganization before an adult emerges. Timing varies with species, temperature, and season.",
+      "sources": "Australian Museum - Lepidoptera; BBC Earth - Butterfly facts",
+      "distance": 0.3484,
+      "similarity": 0.6516
+    },
+    {
+      "record_id": "KB-01-03",
+      "animal_label": "Butterfly",
+      "topic": "Diet and feeding",
+      "text": "Butterfly. Many adult butterflies drink flower nectar using a long, coiled mouthpart called a proboscis. Some also obtain nutrients from rotting fruit, tree sap, or damp soil. Caterpillars usually chew leaves or other plant tissues, and particular species may depend on a small set of host plants. Adult and larval diets are therefore often different.",
+      "sources": "Australian Museum - Lepidoptera; BBC Earth - Butterfly facts",
+      "distance": 0.436,
+      "similarity": 0.564
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "node_history": [
+    "classify_image",
+    "check_prediction",
+    "retrieve_information",
+    "check_evidence",
+    "generate_report",
+    "finish"
+  ],
+  "timings": [
+    {
+      "node": "classify_image",
+      "seconds": 0.4293
+    },
+    {
+      "node": "check_prediction",
+      "seconds": 0.0
+    },
+    {
+      "node": "retrieve_information#1",
+      "seconds": 3.3819
+    },
+    {
+      "node": "check_evidence",
+      "seconds": 0.0
+    },
+    {
+      "node": "generate_report",
+      "seconds": 0.0
+    }
+  ],
+  "status": "completed",
+  "total_time_s": 3.817
+}
