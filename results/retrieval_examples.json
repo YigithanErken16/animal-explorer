@@ -1,0 +1,350 @@
+{
+  "k=3, filter=False": [
+    {
+      "record_id": "KB-06-02",
+      "animal_label": "Elephant",
+      "topic": "Habitat and distribution",
+      "text": "Elephant. Elephants occur in parts of Africa and Asia, depending on species. Different populations live in savannas, forests, grasslands, and mixed habitats. They require access to large quantities of plant food and water and often move over wide areas. Habitat fragmentation and conflict with people can restrict movement and threaten populations.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.2982,
+      "similarity": 0.7018
+    },
+    {
+      "record_id": "KB-06-01",
+      "animal_label": "Elephant",
+      "topic": "Identification",
+      "text": "Elephant. Elephants are very large terrestrial mammals with a muscular trunk, thick skin, column-like legs, and broad ears. The trunk is an extended nose and upper lip used to smell, touch, drink, and manipulate objects. African and Asian elephants differ in ear shape, body proportions, and other features. Tusks are elongated upper incisors and are not present in every individual.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3211,
+      "similarity": 0.6789
+    },
+    {
+      "record_id": "KB-06-03",
+      "animal_label": "Elephant",
+      "topic": "Diet and feeding",
+      "text": "Elephant. Elephants are herbivores that consume grasses, leaves, twigs, bark, roots, and fruit, depending on season and habitat. Because of their large body size they spend much time feeding. The trunk helps gather food and draw water for drinking. Their digestive system processes plant matter, but much consumed material passes through incompletely digested.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3441,
+      "similarity": 0.6559
+    }
+  ],
+  "k=3, filter=True": [
+    {
+      "record_id": "KB-06-02",
+      "animal_label": "Elephant",
+      "topic": "Habitat and distribution",
+      "text": "Elephant. Elephants occur in parts of Africa and Asia, depending on species. Different populations live in savannas, forests, grasslands, and mixed habitats. They require access to large quantities of plant food and water and often move over wide areas. Habitat fragmentation and conflict with people can restrict movement and threaten populations.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.2982,
+      "similarity": 0.7018
+    },
+    {
+      "record_id": "KB-06-01",
+      "animal_label": "Elephant",
+      "topic": "Identification",
+      "text": "Elephant. Elephants are very large terrestrial mammals with a muscular trunk, thick skin, column-like legs, and broad ears. The trunk is an extended nose and upper lip used to smell, touch, drink, and manipulate objects. African and Asian elephants differ in ear shape, body proportions, and other features. Tusks are elongated upper incisors and are not present in every individual.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3211,
+      "similarity": 0.6789
+    },
+    {
+      "record_id": "KB-06-03",
+      "animal_label": "Elephant",
+      "topic": "Diet and feeding",
+      "text": "Elephant. Elephants are herbivores that consume grasses, leaves, twigs, bark, roots, and fruit, depending on season and habitat. Because of their large body size they spend much time feeding. The trunk helps gather food and draw water for drinking. Their digestive system processes plant matter, but much consumed material passes through incompletely digested.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3441,
+      "similarity": 0.6559
+    }
+  ],
+  "k=6, filter=False": [
+    {
+      "record_id": "KB-06-02",
+      "animal_label": "Elephant",
+      "topic": "Habitat and distribution",
+      "text": "Elephant. Elephants occur in parts of Africa and Asia, depending on species. Different populations live in savannas, forests, grasslands, and mixed habitats. They require access to large quantities of plant food and water and often move over wide areas. Habitat fragmentation and conflict with people can restrict movement and threaten populations.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.2982,
+      "similarity": 0.7018
+    },
+    {
+      "record_id": "KB-06-01",
+      "animal_label": "Elephant",
+      "topic": "Identification",
+      "text": "Elephant. Elephants are very large terrestrial mammals with a muscular trunk, thick skin, column-like legs, and broad ears. The trunk is an extended nose and upper lip used to smell, touch, drink, and manipulate objects. African and Asian elephants differ in ear shape, body proportions, and other features. Tusks are elongated upper incisors and are not present in every individual.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3211,
+      "similarity": 0.6789
+    },
+    {
+      "record_id": "KB-06-03",
+      "animal_label": "Elephant",
+      "topic": "Diet and feeding",
+      "text": "Elephant. Elephants are herbivores that consume grasses, leaves, twigs, bark, roots, and fruit, depending on season and habitat. Because of their large body size they spend much time feeding. The trunk helps gather food and draw water for drinking. Their digestive system processes plant matter, but much consumed material passes through incompletely digested.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3441,
+      "similarity": 0.6559
+    },
+    {
+      "record_id": "KB-06-06",
+      "animal_label": "Elephant",
+      "topic": "Ecological role and interesting facts",
+      "text": "Elephant. Elephants influence ecosystems by dispersing seeds, moving through vegetation, digging for water, and opening pathways. They are sometimes called ecosystem engineers. Important threats include habitat loss, human-elephant conflict, and poaching. Not all elephants have large visible tusks, and conservation status differs among elephant species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3935,
+      "similarity": 0.6065
+    },
+    {
+      "record_id": "KB-06-04",
+      "animal_label": "Elephant",
+      "topic": "Behavior and communication",
+      "text": "Elephant. Elephants have complex social relationships. Many female elephants and calves live in family groups, often led by an experienced adult female. They communicate using vocalizations, body posture, touch, and low-frequency sounds. Elephants can remember travel routes and sources of food or water. Social arrangements differ among populations and species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.4185,
+      "similarity": 0.5815
+    },
+    {
+      "record_id": "KB-06-05",
+      "animal_label": "Elephant",
+      "topic": "Life cycle and reproduction",
+      "text": "Elephant. Elephants give birth to live calves. Gestation lasts approximately 22 months, among the longest of land mammals. Calves depend on milk and extended care, and other members of a family group may help protect young. Elephants mature slowly and can live for several decades. Reproduction rates are comparatively low, which makes population recovery slow.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.4325,
+      "similarity": 0.5675
+    }
+  ],
+  "k=6, filter=True": [
+    {
+      "record_id": "KB-06-02",
+      "animal_label": "Elephant",
+      "topic": "Habitat and distribution",
+      "text": "Elephant. Elephants occur in parts of Africa and Asia, depending on species. Different populations live in savannas, forests, grasslands, and mixed habitats. They require access to large quantities of plant food and water and often move over wide areas. Habitat fragmentation and conflict with people can restrict movement and threaten populations.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.2982,
+      "similarity": 0.7018
+    },
+    {
+      "record_id": "KB-06-01",
+      "animal_label": "Elephant",
+      "topic": "Identification",
+      "text": "Elephant. Elephants are very large terrestrial mammals with a muscular trunk, thick skin, column-like legs, and broad ears. The trunk is an extended nose and upper lip used to smell, touch, drink, and manipulate objects. African and Asian elephants differ in ear shape, body proportions, and other features. Tusks are elongated upper incisors and are not present in every individual.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3211,
+      "similarity": 0.6789
+    },
+    {
+      "record_id": "KB-06-03",
+      "animal_label": "Elephant",
+      "topic": "Diet and feeding",
+      "text": "Elephant. Elephants are herbivores that consume grasses, leaves, twigs, bark, roots, and fruit, depending on season and habitat. Because of their large body size they spend much time feeding. The trunk helps gather food and draw water for drinking. Their digestive system processes plant matter, but much consumed material passes through incompletely digested.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3441,
+      "similarity": 0.6559
+    },
+    {
+      "record_id": "KB-06-06",
+      "animal_label": "Elephant",
+      "topic": "Ecological role and interesting facts",
+      "text": "Elephant. Elephants influence ecosystems by dispersing seeds, moving through vegetation, digging for water, and opening pathways. They are sometimes called ecosystem engineers. Important threats include habitat loss, human-elephant conflict, and poaching. Not all elephants have large visible tusks, and conservation status differs among elephant species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3935,
+      "similarity": 0.6065
+    },
+    {
+      "record_id": "KB-06-04",
+      "animal_label": "Elephant",
+      "topic": "Behavior and communication",
+      "text": "Elephant. Elephants have complex social relationships. Many female elephants and calves live in family groups, often led by an experienced adult female. They communicate using vocalizations, body posture, touch, and low-frequency sounds. Elephants can remember travel routes and sources of food or water. Social arrangements differ among populations and species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.4185,
+      "similarity": 0.5815
+    },
+    {
+      "record_id": "KB-06-05",
+      "animal_label": "Elephant",
+      "topic": "Life cycle and reproduction",
+      "text": "Elephant. Elephants give birth to live calves. Gestation lasts approximately 22 months, among the longest of land mammals. Calves depend on milk and extended care, and other members of a family group may help protect young. Elephants mature slowly and can live for several decades. Reproduction rates are comparatively low, which makes population recovery slow.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.4325,
+      "similarity": 0.5675
+    }
+  ],
+  "k=10, filter=False": [
+    {
+      "record_id": "KB-06-02",
+      "animal_label": "Elephant",
+      "topic": "Habitat and distribution",
+      "text": "Elephant. Elephants occur in parts of Africa and Asia, depending on species. Different populations live in savannas, forests, grasslands, and mixed habitats. They require access to large quantities of plant food and water and often move over wide areas. Habitat fragmentation and conflict with people can restrict movement and threaten populations.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.2982,
+      "similarity": 0.7018
+    },
+    {
+      "record_id": "KB-06-01",
+      "animal_label": "Elephant",
+      "topic": "Identification",
+      "text": "Elephant. Elephants are very large terrestrial mammals with a muscular trunk, thick skin, column-like legs, and broad ears. The trunk is an extended nose and upper lip used to smell, touch, drink, and manipulate objects. African and Asian elephants differ in ear shape, body proportions, and other features. Tusks are elongated upper incisors and are not present in every individual.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3211,
+      "similarity": 0.6789
+    },
+    {
+      "record_id": "KB-06-03",
+      "animal_label": "Elephant",
+      "topic": "Diet and feeding",
+      "text": "Elephant. Elephants are herbivores that consume grasses, leaves, twigs, bark, roots, and fruit, depending on season and habitat. Because of their large body size they spend much time feeding. The trunk helps gather food and draw water for drinking. Their digestive system processes plant matter, but much consumed material passes through incompletely digested.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3441,
+      "similarity": 0.6559
+    },
+    {
+      "record_id": "KB-06-06",
+      "animal_label": "Elephant",
+      "topic": "Ecological role and interesting facts",
+      "text": "Elephant. Elephants influence ecosystems by dispersing seeds, moving through vegetation, digging for water, and opening pathways. They are sometimes called ecosystem engineers. Important threats include habitat loss, human-elephant conflict, and poaching. Not all elephants have large visible tusks, and conservation status differs among elephant species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3935,
+      "similarity": 0.6065
+    },
+    {
+      "record_id": "KB-06-04",
+      "animal_label": "Elephant",
+      "topic": "Behavior and communication",
+      "text": "Elephant. Elephants have complex social relationships. Many female elephants and calves live in family groups, often led by an experienced adult female. They communicate using vocalizations, body posture, touch, and low-frequency sounds. Elephants can remember travel routes and sources of food or water. Social arrangements differ among populations and species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.4185,
+      "similarity": 0.5815
+    },
+    {
+      "record_id": "KB-06-05",
+      "animal_label": "Elephant",
+      "topic": "Life cycle and reproduction",
+      "text": "Elephant. Elephants give birth to live calves. Gestation lasts approximately 22 months, among the longest of land mammals. Calves depend on milk and extended care, and other members of a family group may help protect young. Elephants mature slowly and can live for several decades. Reproduction rates are comparatively low, which makes population recovery slow.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.4325,
+      "similarity": 0.5675
+    },
+    {
+      "record_id": "KB-07-01",
+      "animal_label": "Horse",
+      "topic": "Identification",
+      "text": "Horse. The horse is a large hoofed mammal in the family Equidae. It has a long neck, a mane, strong legs, and one main weight-bearing hoof on each foot. Horses are adapted for running and have large eyes positioned toward the sides of the head. Body size, coat pattern, and conformation vary among breeds.",
+      "sources": "Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care",
+      "distance": 0.58,
+      "similarity": 0.42
+    },
+    {
+      "record_id": "KB-05-01",
+      "animal_label": "Dog",
+      "topic": "Identification",
+      "text": "Dog. The domestic dog is a mammal in the family Canidae and is closely related to wolves. Dogs have four legs, fur or hair, a keen sense of smell, and teeth adapted for a varied animal-based diet. Breeds differ markedly in height, body build, ear shape, muzzle length, and coat. A single visual category called dog can therefore contain large variation.",
+      "sources": "Encyclopaedia Britannica - Dog; American Kennel Club - Dog Breeds",
+      "distance": 0.6426,
+      "similarity": 0.3574
+    },
+    {
+      "record_id": "KB-04-04",
+      "animal_label": "Cow",
+      "topic": "Behavior and adaptations",
+      "text": "Cow. Cattle are social mammals and often live in groups. They communicate through vocalizations, posture, and contact with other cattle. Grazing, resting, and cud-chewing occupy substantial parts of their day. Their senses help them detect movement and environmental changes. Behavioral needs and stress can be affected by handling practices.",
+      "sources": "Encyclopaedia Britannica - Cattle; FAO - Cattle",
+      "distance": 0.6625,
+      "similarity": 0.3375
+    },
+    {
+      "record_id": "KB-07-04",
+      "animal_label": "Horse",
+      "topic": "Behavior and communication",
+      "text": "Horse. Horses are social animals that often form stable relationships in groups. As prey animals, they are attentive to sights and sounds and may flee perceived danger. They communicate through ear position, tail movement, posture, and vocalizations. Training uses learning and repetition, and handling should account for their size and flight responses.",
+      "sources": "Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care",
+      "distance": 0.6652,
+      "similarity": 0.3348
+    }
+  ],
+  "k=10, filter=True": [
+    {
+      "record_id": "KB-06-02",
+      "animal_label": "Elephant",
+      "topic": "Habitat and distribution",
+      "text": "Elephant. Elephants occur in parts of Africa and Asia, depending on species. Different populations live in savannas, forests, grasslands, and mixed habitats. They require access to large quantities of plant food and water and often move over wide areas. Habitat fragmentation and conflict with people can restrict movement and threaten populations.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.2982,
+      "similarity": 0.7018
+    },
+    {
+      "record_id": "KB-06-01",
+      "animal_label": "Elephant",
+      "topic": "Identification",
+      "text": "Elephant. Elephants are very large terrestrial mammals with a muscular trunk, thick skin, column-like legs, and broad ears. The trunk is an extended nose and upper lip used to smell, touch, drink, and manipulate objects. African and Asian elephants differ in ear shape, body proportions, and other features. Tusks are elongated upper incisors and are not present in every individual.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3211,
+      "similarity": 0.6789
+    },
+    {
+      "record_id": "KB-06-03",
+      "animal_label": "Elephant",
+      "topic": "Diet and feeding",
+      "text": "Elephant. Elephants are herbivores that consume grasses, leaves, twigs, bark, roots, and fruit, depending on season and habitat. Because of their large body size they spend much time feeding. The trunk helps gather food and draw water for drinking. Their digestive system processes plant matter, but much consumed material passes through incompletely digested.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3441,
+      "similarity": 0.6559
+    },
+    {
+      "record_id": "KB-06-06",
+      "animal_label": "Elephant",
+      "topic": "Ecological role and interesting facts",
+      "text": "Elephant. Elephants influence ecosystems by dispersing seeds, moving through vegetation, digging for water, and opening pathways. They are sometimes called ecosystem engineers. Important threats include habitat loss, human-elephant conflict, and poaching. Not all elephants have large visible tusks, and conservation status differs among elephant species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.3935,
+      "similarity": 0.6065
+    },
+    {
+      "record_id": "KB-06-04",
+      "animal_label": "Elephant",
+      "topic": "Behavior and communication",
+      "text": "Elephant. Elephants have complex social relationships. Many female elephants and calves live in family groups, often led by an experienced adult female. They communicate using vocalizations, body posture, touch, and low-frequency sounds. Elephants can remember travel routes and sources of food or water. Social arrangements differ among populations and species.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.4185,
+      "similarity": 0.5815
+    },
+    {
+      "record_id": "KB-06-05",
+      "animal_label": "Elephant",
+      "topic": "Life cycle and reproduction",
+      "text": "Elephant. Elephants give birth to live calves. Gestation lasts approximately 22 months, among the longest of land mammals. Calves depend on milk and extended care, and other members of a family group may help protect young. Elephants mature slowly and can live for several decades. Reproduction rates are comparatively low, which makes population recovery slow.",
+      "sources": "World Wildlife Fund - Elephants; Encyclopaedia Britannica - Elephant",
+      "distance": 0.4325,
+      "similarity": 0.5675
+    }
+  ],
+  "unknown_animal_Zebra_filter=True": [],
+  "unknown_animal_Zebra_filter=False": [
+    {
+      "record_id": "KB-07-01",
+      "animal_label": "Horse",
+      "topic": "Identification",
+      "text": "Horse. The horse is a large hoofed mammal in the family Equidae. It has a long neck, a mane, strong legs, and one main weight-bearing hoof on each foot. Horses are adapted for running and have large eyes positioned toward the sides of the head. Body size, coat pattern, and conformation vary among breeds.",
+      "sources": "Encyclopaedia Britannica - Horse; University of Minnesota Extension - Horse Care",
+      "distance": 0.6266,
+      "similarity": 0.3734
+    },
+    {
+      "record_id": "KB-01-06",
+      "animal_label": "Butterfly",
+      "topic": "Ecological role and interesting facts",
+      "text": "Butterfly. Many butterflies visit flowers and may contribute to pollination. Their caterpillars provide food for birds and other animals, while adults are prey for many predators. Changes in butterfly populations can help researchers notice changes in local environments. The diversity of wing patterns reflects different evolutionary adaptations.",
+      "sources": "Australian Museum - Lepidoptera; BBC Earth - Butterfly facts",
+      "distance": 0.6494,
+      "similarity": 0.3506
+    },
+    {
+      "record_id": "KB-01-04",
+      "animal_label": "Butterfly",
+      "topic": "Behavior and adaptations",
+      "text": "Butterfly. Butterflies frequently bask in sunlight to warm their bodies before flight. Wing colors can aid camouflage, warning, or mate recognition. Some species migrate long distances; others remain within small areas. Butterflies detect environmental cues through their eyes and antennae. Not every butterfly migrates or has bright wings.",
+      "sources": "Australian Museum - Lepidoptera; BBC Earth - Butterfly facts",
+      "distance": 0.651,
+      "similarity": 0.349
+    }
+  ]
+}

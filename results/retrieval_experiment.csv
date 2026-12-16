@@ -1,0 +1,61 @@
+k,filter,animal,n_returned,precision,topic_coverage,mean_similarity,top1_similarity,wrong_animals
+3,False,Butterfly,3,1.0,0.5,0.716,0.7425,
+3,False,Cat,3,1.0,0.5,0.6073,0.6519,
+3,False,Chicken,3,1.0,0.5,0.6293,0.6786,
+3,False,Cow,3,1.0,0.5,0.6372,0.673,
+3,False,Dog,3,1.0,0.5,0.5926,0.6417,
+3,False,Elephant,3,1.0,0.5,0.6789,0.7018,
+3,False,Horse,3,1.0,0.5,0.646,0.6919,
+3,False,Sheep,3,1.0,0.5,0.6728,0.6865,
+3,False,Spider,3,1.0,0.5,0.6731,0.7045,
+3,False,Squirrel,3,1.0,0.5,0.6604,0.6734,
+3,True,Butterfly,3,1.0,0.5,0.716,0.7425,
+3,True,Cat,3,1.0,0.5,0.6073,0.6519,
+3,True,Chicken,3,1.0,0.5,0.6293,0.6786,
+3,True,Cow,3,1.0,0.5,0.6372,0.673,
+3,True,Dog,3,1.0,0.5,0.5926,0.6417,
+3,True,Elephant,3,1.0,0.5,0.6789,0.7018,
+3,True,Horse,3,1.0,0.5,0.646,0.6919,
+3,True,Sheep,3,1.0,0.5,0.6728,0.6865,
+3,True,Spider,3,1.0,0.5,0.6731,0.7045,
+3,True,Squirrel,3,1.0,0.5,0.6604,0.6734,
+6,False,Butterfly,6,1.0,1.0,0.6733,0.7425,
+6,False,Cat,6,1.0,1.0,0.5764,0.6519,
+6,False,Chicken,6,1.0,1.0,0.5786,0.6786,
+6,False,Cow,6,1.0,1.0,0.5887,0.673,
+6,False,Dog,6,1.0,1.0,0.5528,0.6417,
+6,False,Elephant,6,1.0,1.0,0.632,0.7018,
+6,False,Horse,6,1.0,1.0,0.6148,0.6919,
+6,False,Sheep,6,1.0,1.0,0.6414,0.6865,
+6,False,Spider,6,1.0,1.0,0.6224,0.7045,
+6,False,Squirrel,6,1.0,1.0,0.6398,0.6734,
+6,True,Butterfly,6,1.0,1.0,0.6733,0.7425,
+6,True,Cat,6,1.0,1.0,0.5764,0.6519,
+6,True,Chicken,6,1.0,1.0,0.5786,0.6786,
+6,True,Cow,6,1.0,1.0,0.5887,0.673,
+6,True,Dog,6,1.0,1.0,0.5528,0.6417,
+6,True,Elephant,6,1.0,1.0,0.632,0.7018,
+6,True,Horse,6,1.0,1.0,0.6148,0.6919,
+6,True,Sheep,6,1.0,1.0,0.6414,0.6865,
+6,True,Spider,6,1.0,1.0,0.6224,0.7045,
+6,True,Squirrel,6,1.0,1.0,0.6398,0.6734,
+10,False,Butterfly,10,0.6,1.0,0.5524,0.7425,Spider
+10,False,Cat,10,0.6,1.0,0.4967,0.6519,Dog
+10,False,Chicken,10,0.6,1.0,0.4797,0.6786,Squirrel
+10,False,Cow,10,0.6,1.0,0.5232,0.673,"Elephant, Horse, Sheep"
+10,False,Dog,10,0.6,1.0,0.4671,0.6417,"Cat, Horse"
+10,False,Elephant,10,0.6,1.0,0.5242,0.7018,"Cow, Dog, Horse"
+10,False,Horse,10,0.6,1.0,0.5106,0.6919,"Cow, Dog, Elephant"
+10,False,Sheep,10,0.6,1.0,0.566,0.6865,"Cow, Horse"
+10,False,Spider,10,0.6,1.0,0.5363,0.7045,Butterfly
+10,False,Squirrel,10,0.6,1.0,0.5231,0.6734,Chicken
+10,True,Butterfly,6,1.0,1.0,0.6733,0.7425,
+10,True,Cat,6,1.0,1.0,0.5764,0.6519,
+10,True,Chicken,6,1.0,1.0,0.5786,0.6786,
+10,True,Cow,6,1.0,1.0,0.5887,0.673,
+10,True,Dog,6,1.0,1.0,0.5528,0.6417,
+10,True,Elephant,6,1.0,1.0,0.632,0.7018,
+10,True,Horse,6,1.0,1.0,0.6148,0.6919,
+10,True,Sheep,6,1.0,1.0,0.6414,0.6865,
+10,True,Spider,6,1.0,1.0,0.6224,0.7045,
+10,True,Squirrel,6,1.0,1.0,0.6398,0.6734,
