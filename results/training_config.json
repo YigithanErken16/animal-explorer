@@ -1,0 +1,24 @@
+{
+  "model": "ResNet18 (torchvision, ImageNet1K_V1 pretrained), fc -> 10 classes",
+  "fine_tuning": "all layers trained",
+  "epochs": 10,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "image_size": 224,
+  "mixed_precision": true,
+  "augmentation_train": "RandomResizedCrop(0.7-1.0), HorizontalFlip, Rotation(15), ColorJitter(0.2)",
+  "model_selection": "best validation accuracy",
+  "seed": 42,
+  "hardware": {
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8"
+  },
+  "best_epoch": 3,
+  "best_val_acc": 0.9702802151146335
+}

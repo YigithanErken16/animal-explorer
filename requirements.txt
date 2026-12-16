@@ -1,0 +1,33 @@
+# Animal Explorer - Python 3.12 ile test edilecek
+#
+# ONEMLI: torch ve torchvision CUDA destekli kurulmali. Once bunlari ayri kurun:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# Sonra geri kalanini:
+#   pip install -r requirements.txt
+
+# Derin ogrenme / goruntu
+torch
+torchvision
+pillow
+numpy
+
+# Veri seti (Hugging Face: Rapidata/Animals-10)
+datasets
+
+# Degerlendirme ve grafikler
+scikit-learn
+matplotlib
+pandas
+tqdm
+
+# RAG: embedding + vektor veritabani
+sentence-transformers
+chromadb
+
+# Ajan ve izleme
+langgraph
+langchain-core
+langsmith
+
+# Ortam degiskenleri (.env)
+python-dotenv

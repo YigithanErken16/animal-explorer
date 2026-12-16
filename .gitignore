@@ -1,0 +1,33 @@
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# Gizli anahtarlar (LangSmith API key vb.) - .env.example repoda kalir
+.env
+
+# Python onbellegi
+__pycache__/
+*.py[cod]
+
+# Hugging Face onbellegi (veri seti varsayilan olarak ~/.cache altinda, yine de garanti)
+.cache/
+hf_cache/
+
+# ChromaDB veritabani (build_vector_db.py ile yeniden olusturulur)
+chroma_db/
+*.sqlite3
+
+# Model checkpoint'leri: sadece secilen en iyi model repoda (~45 MB)
+models/*.pth
+!models/best_model.pth
+
+# Not: data/ klasoru sadece split dosyalarini (indeksler, CSV) icerir,
+# tekrarlanabilirlik icin repoda kalir.
+
+# Editor / isletim sistemi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
