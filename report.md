@@ -1,7 +1,7 @@
 ---
 title: "Animal Explorer: Vision Classification, RAG and LangGraph Agents"
 subtitle: "CSE 3123 Mathematical Methods in Artificial Intelligence: Technical Report"
-author: "[Name Surname] – [Student ID]"
+author: "Yiğithan Erken – 230316060"
 date: "December 2026"
 ---
 
